@@ -1,0 +1,12 @@
+node_modules/
+venv/
+__pycache__/
+*.pyc
+frontend/dist/
+uploads/
+data/
+config/god_config.json
+*.db
+.env
+.DS_Store
+Thumbs.db
